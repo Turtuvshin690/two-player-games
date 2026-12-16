@@ -18,7 +18,7 @@ class TicTacToeView(context: Context, private val onExit: () -> Unit) : View(con
 
     private val bgPaint = Paint().apply { color = Color.parseColor("#101418") }
     private val linePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#78909C"); strokeWidth = 6f }
-    private val xPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#4FC3F7"); style = Paint.Style.STROKE; cap = Paint.Cap.ROUND }
+    private val xPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#4FC3F7"); style = Paint.Style.STROKE; strokeCap = Paint.Cap.ROUND }
     private val oPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#FF5252"); style = Paint.Style.STROKE }
     private val textPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         color = Color.WHITE; textAlign = Paint.Align.CENTER
@@ -30,7 +30,7 @@ class TicTacToeView(context: Context, private val onExit: () -> Unit) : View(con
         intArrayOf(0, 4, 8), intArrayOf(2, 4, 6)
     )
 
-    private fun cellSize() = min(width, height * 0.72f) / 3f
+    private fun cellSize() = min(width.toFloat(), height * 0.72f) / 3f
     private fun boardLeft() = width / 2f - cellSize() * 3f / 2f
     private fun boardTop() = height * 0.20f
 
