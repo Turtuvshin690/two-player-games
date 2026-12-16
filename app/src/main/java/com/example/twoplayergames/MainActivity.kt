@@ -41,6 +41,13 @@ class MainActivity : Activity() {
             gravity = Gravity.CENTER
             setPadding(0, 0, 0, pad * 2)
         }
+        val logo = android.widget.ImageView(this).apply {
+            setImageResource(R.mipmap.ic_launcher)
+            val logoSize = (170 * resources.displayMetrics.density).toInt()
+            layoutParams = LinearLayout.LayoutParams(logoSize, logoSize)
+            setPadding(0, 0, 0, pad)
+        }
+        layout.addView(logo)
         layout.addView(title)
         layout.addView(subtitle)
 
