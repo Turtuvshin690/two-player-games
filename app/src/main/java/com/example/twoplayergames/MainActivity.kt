@@ -42,7 +42,7 @@ class MainActivity : Activity() {
             setPadding(0, 0, 0, pad * 2)
         }
         val logo = android.widget.ImageView(this).apply {
-            setImageResource(R.mipmap.ic_launcher)
+            setImageResource(R.drawable.ic_launcher)
             val logoSize = (170 * resources.displayMetrics.density).toInt()
             layoutParams = LinearLayout.LayoutParams(logoSize, logoSize)
             setPadding(0, 0, 0, pad)
