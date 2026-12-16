@@ -3,10 +3,10 @@ plugins {
     id 'org.jetbrains.kotlin.android'
 }
 android {
-    namespace 'com.example.airhockey1v1'
+    namespace 'com.example.twoplayergames'
     compileSdk 35
     defaultConfig {
-        applicationId 'com.example.airhockey1v1'
+        applicationId 'com.example.twoplayergames'
         minSdk 24
         targetSdk 35
         versionCode 1
