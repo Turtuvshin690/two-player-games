@@ -108,7 +108,7 @@ class AirHockeyView(context: Context, private val onExit: () -> Unit) : View(con
         if (velY < 0f) {
             val py = topPaddleY()
             if (ballY - ballR <= py + ph / 2f && ballY - ballR >= py - ph / 2f - ballR * 2f && abs(ballX - topX) <= pw / 2f + ballR) bounce(true)
- gas        }
+        }
         if (velY > 0f) {
             val py = bottomPaddleY()
             if (ballY + ballR >= py - ph / 2f && ballY + ballR <= py + ph / 2f + ballR * 2f && abs(ballX - bottomX) <= pw / 2f + ballR) bounce(false)
